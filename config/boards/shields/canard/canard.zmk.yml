@@ -1,0 +1,8 @@
+file_format: "1"
+id: canard
+name: Canard
+type: shield
+url: https://github.com/Aahan-1105/zmk-config-canard
+requires: [pro_micro]
+features:
+  - keys
